@@ -1,0 +1,12 @@
+# Basic requirements for testing
+google-auth>=2.0.0
+google-auth-oauthlib>=0.5.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.0.0
+
+# Optional for file processing (install as needed)
+# PyPDF2>=3.0.0
+# python-docx>=0.8.11
+# openpyxl>=3.1.0
+# python-pptx>=0.6.21
+# beautifulsoup4>=4.12.0

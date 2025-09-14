@@ -1,0 +1,21 @@
+# Optional dependencies for file processing
+# Install with: pip install -r requirements_optional.txt
+
+# PDF processing
+PyPDF2>=3.0.0
+
+# Word document processing
+python-docx>=0.8.11
+
+# Excel/spreadsheet processing
+openpyxl>=3.1.0
+
+# PowerPoint processing
+python-pptx>=0.6.21
+
+# HTML processing (better than regex)
+beautifulsoup4>=4.12.0
+
+# Additional useful libraries
+pandas>=2.0.0  # For advanced CSV/Excel processing
+lxml>=4.9.0    # XML processing enhancement
